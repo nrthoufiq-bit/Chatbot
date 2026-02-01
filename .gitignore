@@ -1,0 +1,6 @@
+
+*.h5
+*.pkl
+*.rar
+chatbot_model.model/
+__pycache__/
